@@ -1,34 +1,51 @@
 {
  "actions": [],
+ "allow_guest_to_view": 1,
  "allow_import": 1,
  "allow_rename": 1,
  "autoname": "autoincrement",
  "creation": "2026-01-05 10:58:22.985045",
+ "default_view": "List",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
+  "title",
   "make",
   "year",
   "color",
+  "insurance_expiry",
+  "summary",
+  "get_summary",
   "column_break_sarv",
   "model",
-  "license_plate"
+  "license_plate",
+  "is_published",
+  "route",
+  "image",
+  "status",
+  "condition"
  ],
  "fields": [
   {
    "fieldname": "make",
    "fieldtype": "Data",
-   "label": "Make"
+   "in_list_view": 1,
+   "label": "Make",
+   "reqd": 1
   },
   {
    "fieldname": "year",
    "fieldtype": "Int",
-   "label": "Year"
+   "in_list_view": 1,
+   "label": "Year",
+   "non_negative": 1
   },
   {
    "fieldname": "color",
    "fieldtype": "Data",
-   "label": "Color"
+   "in_list_view": 1,
+   "label": "Color",
+   "reqd": 1
   },
   {
    "fieldname": "column_break_sarv",
