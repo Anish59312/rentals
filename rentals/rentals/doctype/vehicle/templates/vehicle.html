@@ -1,0 +1,19 @@
+{% extends "templates/web.html" %}
+
+{% block page_content %}
+<h1>{{ title }}</h1>
+<h2>Color: {{ doc.color }}</h2>
+
+{% if doc.image %}
+<img src="{{ doc.image }}">
+{% else %}
+<span> no image available</span>
+{% endif %}
+
+<br><br>
+
+<a class="btn btn-warning" href="/order-a-ride/new?vehicle={{ title }}">Book Ride</a>
+
+{% endblock %}
+
+<!-- this is a sample default web page template -->
