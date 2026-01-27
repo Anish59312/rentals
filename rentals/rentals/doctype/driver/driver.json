@@ -9,12 +9,13 @@
  "field_order": [
   "column_break_zxbb",
   "first_name",
-  "license_number",
   "check",
+  "license_number",
+  "full_name",
   "column_break_ffgp",
   "second_name",
-  "phone_number",
-  "attach_image_aqiv"
+  "attach_image_aqiv",
+  "phone_number"
  ],
  "fields": [
   {
@@ -54,21 +55,32 @@
    "max_height": "2rem"
   },
   {
+   "default": "+91",
    "fieldname": "phone_number",
-   "fieldtype": "Phone",
+   "fieldtype": "Data",
    "in_list_view": 1,
    "label": "Phone Number",
    "reqd": 1
   },
   {
    "fieldname": "attach_image_aqiv",
-   "fieldtype": "Attach Image"
+   "fieldtype": "Attach Image",
+   "label": "Driver's Photo"
+  },
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "is_virtual": 1,
+   "label": "Full Name",
+   "max_height": "2rem",
+   "options": "f\"{doc.first_name} {doc.second_name}\"",
+   "read_only": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-01-05 11:10:12.260699",
+ "modified": "2026-01-09 13:00:47.131912",
  "modified_by": "Administrator",
  "module": "Rentals",
  "name": "Driver",
@@ -90,9 +102,10 @@
  ],
  "row_format": "Dynamic",
  "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
  "sort_field": "creation",
  "sort_order": "DESC",
  "states": [],
- "title_field": "license_number",
+ "title_field": "first_name",
  "track_changes": 1
 }

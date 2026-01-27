@@ -6,4 +6,7 @@ from frappe.model.document import Document
 
 
 class Driver(Document):
-	pass
+	# def before_save(self):
+	# 	self.full_name = f"{self.first_name or ''} {self.second_name or ''}"
+    pass
+
