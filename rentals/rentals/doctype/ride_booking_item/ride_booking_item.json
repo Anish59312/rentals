@@ -9,7 +9,7 @@
   "source",
   "destination",
   "column_break_suzg",
-  "distance1"
+  "distance"
  ],
  "fields": [
   {
@@ -32,7 +32,7 @@
   },
   {
    "description": "in km",
-   "fieldname": "distance1",
+   "fieldname": "distance",
    "fieldtype": "Float",
    "in_list_view": 1,
    "label": "Distance",

@@ -4,6 +4,7 @@ app_publisher = "ANISH"
 app_description = "Rentals for luxury cars"
 app_email = "anish31442@gmail.com"
 app_license = "mit"
+fixtures=['Vehicle Type', 'Rentals Settings']
 
 # Apps
 # ------------------
