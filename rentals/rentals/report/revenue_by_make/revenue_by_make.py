@@ -37,6 +37,7 @@ def execute(filters: dict | None = None):
 	)
 
 
+
 def get_columns() -> list[dict]:
 	"""Return columns for the report.
 
